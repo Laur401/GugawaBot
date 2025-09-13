@@ -1,0 +1,11 @@
+Boto funkcionalumas:
+
+- Nuskaito gimtadienio info, naudotojo profilį;
+- Leidžia atnaujinti gimtadienio info;
+- Suėjus laikui siunčia žinutę su announcementu;
+- Komanda visų gimtadienių sąrašui;
+
+Apsaugos:
+
+- Tikrinti ar botas naudojamas serveryje pagal ID;
+
